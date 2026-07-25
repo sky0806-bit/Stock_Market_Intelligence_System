@@ -1,0 +1,15 @@
+chromadb
+cohere
+joblib
+matplotlib
+newsapi-python
+numpy
+pandas
+requests
+scikit-learn
+sentence-transformers
+shap
+streamlit
+torch
+transformers
+yfinance
